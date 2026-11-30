@@ -3,7 +3,7 @@ import plugins from "./plugins.ts";
 
 const site = lume({
   src: "./src",
-  location: new URL("https://ilyeshdz.github.io/personal/"),
+  location: new URL("https://hdzilyes.me/"),
   server: {
     open: false,
   },
