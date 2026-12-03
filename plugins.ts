@@ -110,6 +110,7 @@ export default function (userOptions?: Options) {
       .add([".css"])
       .add("js")
       .add("favicon.png")
+      .add("images")
       .add("uploads")
       .mergeKey("extra_head", "stringArray")
       .preprocess([".md"], (pages) => {

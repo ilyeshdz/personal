@@ -43,3 +43,190 @@
   margin-bottom: var(--row-gap-small);
   border-radius: 1em;
 }
+
+/* Figures, brand details, repository cards, and notes. */
+
+.project-figure {
+  margin: var(--row-gap-small) 0;
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-line);
+  border-radius: 1em;
+}
+
+.project-figure figcaption {
+  margin-top: 0.6em;
+  color: var(--color-dim);
+  font: var(--font-small);
+  text-align: center;
+}
+
+.project-brand {
+  margin: var(--row-gap-small) 0;
+  padding: 1.25em 1.5em;
+  border: 1px solid var(--color-line);
+  border-radius: 1em;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(221, 90, 140, 0.16) 1px, transparent 0) 0 0 / 12px 12px,
+    var(--color-bg);
+}
+
+.project-brand-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1em 2em;
+}
+
+.project-brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.9em;
+}
+
+.project-brand-mark img {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+}
+
+.project-brand-name {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--color-base);
+}
+
+.project-brand-tagline {
+  margin: 0.3em 0 0;
+  color: var(--color-dim);
+  font: var(--font-small);
+}
+
+.project-brand-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-left: auto;
+}
+
+.project-brand-colors span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.3em 0.65em;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-bg);
+  color: var(--color-dim);
+  font-size: 0.75rem;
+}
+
+.project-brand-colors span::before {
+  content: "";
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  background: var(--swatch);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.project-brand figcaption {
+  margin-top: 1em;
+  color: var(--color-dim);
+  font: var(--font-small);
+}
+
+/* Base uses its own violet, ink, and paper palette. */
+
+.project-brand--base {
+  background:
+    radial-gradient(circle at 1px 1px, rgba(23, 23, 23, 0.08) 1px, transparent 0) 0 0 / 12px 12px,
+    #c9bfff;
+  border-color: #b9acfa;
+}
+
+.project-brand--base .project-brand-name {
+  font-family: var(--font-family-ui);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.project-brand--base .project-brand-name,
+.project-brand--base .project-brand-tagline,
+.project-brand--base figcaption {
+  color: #171717;
+}
+
+.project-brand--base .project-brand-colors span {
+  background: #f8f8f2;
+  border-color: #b9acfa;
+  color: #514381;
+}
+
+.project-repos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+  gap: 0.75em;
+  margin: var(--row-gap-small) 0;
+}
+
+.project-repo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  padding: 1em;
+  border: 1px solid var(--color-line);
+  border-radius: 0.9em;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+a.project-repo:hover {
+  border-color: var(--color-pink);
+  transform: translateY(-2px);
+}
+
+.project-repo strong {
+  font-family: var(--font-family-display);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--color-base);
+}
+
+.project-repo span {
+  color: var(--color-dim);
+  font-size: 0.85em;
+  line-height: 1.45;
+}
+
+.project-repo small {
+  margin-top: auto;
+  padding-top: 0.5em;
+  color: var(--color-dim);
+  font-size: 0.75em;
+}
+
+.project-note {
+  margin: var(--row-gap-small) 0;
+  padding: 1.25em 1.5em;
+  border: 2px solid transparent;
+  border-radius: 1em;
+  background:
+    linear-gradient(var(--color-bg), var(--color-bg)) padding-box,
+    var(--gradient-love-text) border-box;
+}
+
+.project-note p {
+  margin: 0;
+}
+
+.project-note p + p {
+  margin-top: 0.75em;
+}

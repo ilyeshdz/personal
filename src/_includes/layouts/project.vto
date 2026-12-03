@@ -7,7 +7,7 @@ bodyClass: body-post
     <div class="project-header">
       <h1 class="post-title">{{ title }}</h1>
 
-      {{ include "templates/project-source.vto" }}
+      {{ include "templates/project-source.vto" { source: source, website: website } }}
     </div>
 
     {{ include "templates/project-details.vto" }}

@@ -19,7 +19,7 @@ menu:
           </a>
         </h2>
 
-        {{ include "templates/project-source.vto" { source: project.source } }}
+        {{ include "templates/project-source.vto" { source: project.source, website: project.website } }}
       </div>
 
       {{ include "templates/project-details.vto" {
