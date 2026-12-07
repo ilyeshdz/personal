@@ -142,33 +142,6 @@
   font: var(--font-small);
 }
 
-/* Base uses its own violet, ink, and paper palette. */
-
-.project-brand--base {
-  background:
-    radial-gradient(circle at 1px 1px, rgba(23, 23, 23, 0.08) 1px, transparent 0) 0 0 / 12px 12px,
-    #c9bfff;
-  border-color: #b9acfa;
-}
-
-.project-brand--base .project-brand-name {
-  font-family: var(--font-family-ui);
-  font-weight: 700;
-  letter-spacing: -0.04em;
-}
-
-.project-brand--base .project-brand-name,
-.project-brand--base .project-brand-tagline,
-.project-brand--base figcaption {
-  color: #171717;
-}
-
-.project-brand--base .project-brand-colors span {
-  background: #f8f8f2;
-  border-color: #b9acfa;
-  color: #514381;
-}
-
 .project-repos {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));

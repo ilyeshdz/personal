@@ -1,6 +1,6 @@
 ---
 title: "I joined Yapin and ended up writing a client for it twice"
-description: "How a few things I wanted to change in Yapin turned into Yapmod, a rewrite for three platforms, and a community bot called Base."
+description: "How a few things I wanted to change in Yapin turned into Yapmod, a rewrite for three platforms."
 date: 2026-11-30
 author: Ilyes Hernandez
 tags:
@@ -30,11 +30,3 @@ I wrote the shared client first. It builds to one JavaScript file that can run w
 That sounds tidy in a paragraph. It took me weeks. Say a plugin adds a section to Yapin's settings. You can get that section to show up once and think you're done. Then you navigate away and come back. Yapin uses React, the element you attached the section to is gone, and the plugin still thinks it's on the page. I wanted someone writing a character counter or a quick-reply button to be able to spend their time on *that*. Getting the client to handle those little disappearances, and to clean up properly when someone switched a plugin off, was a big part of the rewrite. [More about the plugin system](/projects/yapmod/)
 
 The rebuilt client reached 1.0 on November 19. The desktop app followed on November 20. On November 23 I published the mobile build, an APK for Android and an IPA for iOS. Of everything I shipped that month, the phone version is the one that makes me happiest about the rewrite. Someone had asked me a perfectly reasonable question about using Yapmod on their phone. A month earlier my best answer was that I'd built it for my Mac. Now I could send them a file. [First mobile release](https://github.com/yapmod/mobile/releases/tag/v0.1.0)
-
-## What I'm building now
-
-On November 28 I started writing Base, the community bot I'd wanted to build since my first days on Yapin. Running the little server around Yapmod meant I finally had a place of my own where I'd want to use it.
-
-Base pairs a bot with a dashboard for the people who run a server. Moderation gives staff a private inbox for member reports and a history of the cases they've handled. News is where they can put together an announcement. There's also a separate message composer so they can draft a regular server message and see how it'll look before sending it. Welcome handles greetings when people join, Security handles things like member verification, and Analytics tracks activity such as joins, departures, and messages.
-
-The part I care about most right now is what happens after someone submits a report. On the member's side, that should be a private conversation. On the staff side, the next moderator who comes along should be able to see what happened and whether anybody's dealt with it yet. Six weeks ago I was looking at Yapin and thinking about the color I'd change. Today I'm spending my time on what a moderator sees when they open that inbox. That's where building a client for a few people took me.
